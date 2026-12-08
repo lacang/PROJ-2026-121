@@ -135,8 +135,8 @@ def main():
                                   cost=('广告消耗金额', 'sum')).reset_index().sort_values('日')
         arr = []
         for _, x in g.iterrows():
-            roi = x['gmv'] / x['cost']
-            shp = x['gmv'] / x['dur']
+            roi = x['gmv'] / x['cost'] if x['cost'] else 0.0
+            shp = x['gmv'] / x['dur'] if x['dur'] else 0.0
             arr.append([f"{month}-{int(x['日'])}", round(float(x['dur']), 2), int(round(x['gmv'])),
                         int(round(x['cost'])), round(roi, 2), round(shp, 2)])
         daily[name] = arr
