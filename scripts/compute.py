@@ -20,7 +20,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-TARGETS = ['韩广昊', '陈山松', '孙选博', '郭士博']   # 参与评级人员；康振东、任元丰已移出
+TARGETS = ['陈山松', '孙选博', '郭士博', '任元丰']   # 参与评级人员（2026-12 起：任元丰替换韩广昊，按用户要求）
 
 
 def parse_args():
