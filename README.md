@@ -2,7 +2,7 @@
 
 团队直播岗位的月度绩效排名看板。单文件 HTML，数据内嵌，没有后端，没有外部依赖。
 
-线上：https://lacang.github.io/ximai-dashboard/
+线上：https://lacang.github.io/PROJ-2026-121/
 
 ## 怎么更新数据
 
